@@ -1,0 +1,6 @@
+job_id,role,level,location,salary_monthly,skills
+1,AI Engineer,Junior,Istanbul,34000,"Docker, FastAPI, Git, LLMs, Python, RAG, SQL"
+2,Data Analyst,Junior,Izmir,30000,"Excel, Git, Pandas, Power BI, Python, SQL, Statistics"
+3,Data Scientist,Mid,Remote,56000,"Machine Learning, Pandas, Power BI, Python, Scikit-learn, SQL, Statistics"
+4,ML Engineer,Junior,Ankara,35000,"Docker, FastAPI, Git, Machine Learning, PyTorch, Python"
+5,BI Analyst,Mid,Istanbul,51000,"Excel, Power BI, Python, SQL, Statistics, Tableau"
